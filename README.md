@@ -13,7 +13,7 @@ synthetic and were generated using the fixed seeds given in the assignment.
 
 ## Setup
 
-Each part has its own `requirements.txt`.
+Each part has  own `requirements.txt`.
 
 ```bash
 python3 -m venv venv
