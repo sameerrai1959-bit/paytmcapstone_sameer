@@ -11,9 +11,6 @@ synthetic and were generated using the fixed seeds given in the assignment.
 | 2 | `credit_risk_lending_ml` | 40 | Credit risk and lending ML |
 | 3 | `ai_advisory_blockchain` | 25 | Advisory, valuation and blockchain risk |
 
-## Setup
-
-Each part has  own `requirements.txt`.
 
 ```bash
 python3 -m venv venv
@@ -24,11 +21,9 @@ pip install -r credit_risk_lending_ml/requirements.txt
 pip install -r ai_advisory_blockchain/requirements.txt
 ```
 
-## Running the project
 
 ### Part 1 — Payments & Fraud Analytics
 
-Run these commands from the Part 1 folder:
 
 ```bash
 cd payments_fraud_analytics
@@ -78,23 +73,23 @@ example, a nested `IF/AND` rule for high-value merchant days, and a merchant/sta
 unique-day counts.
 
 The SQL section uses a normalized SQLite structure with merchants, users and transactions. The
-queries cover the required filtering, grouping, joins, burner-account checks and velocity checks.
+queries cover the required filtering, grou, joins, burner-account checks and velocity checks.
 
 The reconciliation script compares transaction IDs first and then checks amount and status for
 transactions found in both files. The dashboard is saved as four PNG layers: headline metrics,
-trends, breakdowns and the top-merchant detail table.
+trends, breakdowns and the topmerchant detail table.
 
 ### Part 2
 
 I kept all thin-file applicants in the dataset and created `is_thin_file` before the train/test
 split. The bureau-score median is calculated from the training set only, then used for both splits.
 Employment type is one-hot encoded and numeric variables are scaled using a `StandardScaler` fitted
-only on training data.
+only on trainingdata.
 
 Both Logistic Regression and Decision Tree are trained on the same split. Logistic Regression gave
 the stronger held-out results, including an AUC of 0.719 compared with 0.531 for the tree. The
 risk-pricing tiers also show increasing observed default rates from the lowest to highest risk
-group. Isolation Forest caught 11 of the 15 seeded anomalies, giving 73.3% recall.
+group. Isolation Forest caught 11 of the 15 seeded anomalies, giving 73.3% recalllll.
 
 ### Part 3
 
@@ -102,7 +97,7 @@ The advisory agent follows the required Think → Act → Observe flow. The port
 fixed by the investor risk category, and CAPM returns are calculated from beta rather than the
 separate analyst-return field. Portfolio volatility uses the required 0.3 pairwise correlation.
 
-The advisory run escalates the two Aggressive profiles because their portfolio volatility is above
+The advisry run esclates the two Aggressivee profiles because their portfolio volatility is above
 20%. Disclosure extraction and the debate example use the deterministic `MOCK_LLM=1` path. The DCF
 uses unlevered FCFF, CAPM-based cost of equity, an illustrative cost of debt and a 3×3 sensitivity
 table. The blockchain appendix covers stablecoins, DAO/tokenomics risk, crypto allocation and the
